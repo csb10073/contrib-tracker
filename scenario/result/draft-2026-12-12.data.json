@@ -1,0 +1,564 @@
+{
+  "meta": {
+    "schema": 1,
+    "project": "스터디 출석 관리 도구",
+    "headCommit": "ee59c723e7fed9e7f0202fb984a27ccaaaf97817",
+    "headShort": "ee59c72",
+    "period": {
+      "since": "2026-12-08",
+      "until": "2026-12-11",
+      "timezone": "+09:00",
+      "sinceGiven": false,
+      "untilGiven": false
+    },
+    "lastHookTs": {
+      "a": "2026-12-10T07:26:16.968Z",
+      "b": "2026-12-11T03:15:56.573Z",
+      "c": null
+    },
+    "unregisteredAuthors": [],
+    "unregisteredRecordCount": 3,
+    "invalidLogLines": 0,
+    "excludedOnlyCommits": [
+      "c7d4e04"
+    ],
+    "unlinkedPromptCount": 2,
+    "config": {
+      "idleGapMinutes": 30,
+      "effort": {
+        "highMinutes": 60,
+        "smallLines": 20,
+        "largeLines": 500,
+        "quickMinutes": 10
+      },
+      "exclude": [
+        "**/package-lock.json",
+        "**/yarn.lock",
+        "**/pnpm-lock.yaml",
+        "**/poetry.lock",
+        "dist/**",
+        "build/**",
+        "node_modules/**",
+        ".contrib/**"
+      ],
+      "artifacts": [
+        "**/*.{ppt,pptx,key,pdf,doc,docx,hwp,hwpx,xls,xlsx}",
+        "**/*.{png,jpg,jpeg,gif,svg,fig,mp4}"
+      ],
+      "promptMode": "full"
+    }
+  },
+  "members": [
+    {
+      "id": "a",
+      "name": "에이",
+      "git": {
+        "commits": 3,
+        "coAuthoredCommits": 1,
+        "added": 176,
+        "removed": 1,
+        "filesChanged": 6,
+        "activeDays": 2,
+        "topDirs": [
+          {
+            "dir": "test",
+            "lines": 103,
+            "files": 2
+          },
+          {
+            "dir": "src",
+            "lines": 72,
+            "files": 2
+          },
+          {
+            "dir": ".",
+            "lines": 2,
+            "files": 2
+          }
+        ],
+        "artifactChanges": 0
+      },
+      "hook": {
+        "sessions": 3,
+        "workMinutes": 81,
+        "prompts": 7,
+        "editedFiles": 5,
+        "bash": {
+          "total": 10,
+          "test": 4,
+          "build": 0,
+          "git": 0,
+          "other": 6
+        }
+      },
+      "ai": {
+        "prompts": 7,
+        "avgHumanChars": 190.7,
+        "aiEditedLines": 175,
+        "committedAddedLines": 176,
+        "aiEditRatio": 0.99
+      },
+      "commits": [
+        {
+          "short": "a7c8ad6",
+          "coAuthored": false
+        },
+        {
+          "short": "1283761",
+          "coAuthored": false
+        },
+        {
+          "short": "d31e69a",
+          "coAuthored": false
+        },
+        {
+          "short": "b7d366c",
+          "coAuthored": true
+        }
+      ],
+      "directCommits": [],
+      "unlinkedPromptCount": 0
+    },
+    {
+      "id": "b",
+      "name": "비",
+      "git": {
+        "commits": 3,
+        "coAuthoredCommits": 0,
+        "added": 1297,
+        "removed": 2,
+        "filesChanged": 2,
+        "activeDays": 1,
+        "topDirs": [
+          {
+            "dir": "public",
+            "lines": 1299,
+            "files": 2
+          }
+        ],
+        "artifactChanges": 0
+      },
+      "hook": {
+        "sessions": 4,
+        "workMinutes": 4.5,
+        "prompts": 5,
+        "editedFiles": 3,
+        "bash": {
+          "total": 5,
+          "test": 0,
+          "build": 0,
+          "git": 0,
+          "other": 5
+        }
+      },
+      "ai": {
+        "prompts": 5,
+        "avgHumanChars": 61.2,
+        "aiEditedLines": 1301,
+        "committedAddedLines": 1297,
+        "aiEditRatio": 1
+      },
+      "commits": [
+        {
+          "short": "986d8ac",
+          "coAuthored": false
+        },
+        {
+          "short": "82c5486",
+          "coAuthored": false
+        },
+        {
+          "short": "bdafaff",
+          "coAuthored": false
+        }
+      ],
+      "directCommits": [],
+      "unlinkedPromptCount": 2
+    },
+    {
+      "id": "c",
+      "name": "씨",
+      "git": {
+        "commits": 3,
+        "coAuthoredCommits": 0,
+        "added": 33,
+        "removed": 0,
+        "filesChanged": 6,
+        "activeDays": 2,
+        "topDirs": [
+          {
+            "dir": "docs",
+            "lines": 17,
+            "files": 1
+          },
+          {
+            "dir": ".",
+            "lines": 16,
+            "files": 4
+          }
+        ],
+        "artifactChanges": 1
+      },
+      "hook": null,
+      "ai": null,
+      "commits": [
+        {
+          "short": "807357a",
+          "coAuthored": false
+        },
+        {
+          "short": "7100a8c",
+          "coAuthored": false
+        },
+        {
+          "short": "b7d366c",
+          "coAuthored": false
+        }
+      ],
+      "directCommits": [
+        "807357a",
+        "7100a8c",
+        "b7d366c"
+      ],
+      "unlinkedPromptCount": 0
+    }
+  ],
+  "commits": [
+    {
+      "hash": "807357ace35d7ea15e39ed23178af94ad9ef6fad",
+      "short": "807357a",
+      "date": "2026-12-08T20:55:47+09:00",
+      "author": "c",
+      "coAuthors": [],
+      "subject": "프로젝트 초기 설정: README, package.json, 기여 기록 설정(.contrib)",
+      "body": "팀 회의에서 Node.js 표준 라이브러리만 쓰기로 정해서 의존성 없이 시작함",
+      "added": 16,
+      "removed": 0,
+      "files": [
+        ".gitattributes",
+        ".gitignore",
+        "README.md",
+        "package.json"
+      ],
+      "artifacts": [],
+      "direct": true,
+      "effort": null,
+      "linkedPrompts": []
+    },
+    {
+      "hash": "a7c8ad6f17a3aa8d82ed5499a7453ab140f54f14",
+      "short": "a7c8ad6",
+      "date": "2026-12-09T10:31:40+09:00",
+      "author": "a",
+      "coAuthors": [],
+      "subject": "출석 분류 기능 추가 (출석/지각/결석)",
+      "body": "스터디 규칙(10분/30분 기준)을 classify()로 구현하고 경계값 테스트 추가. package-lock.json 생성",
+      "added": 63,
+      "removed": 0,
+      "files": [
+        "src/attendance.js",
+        "test/attendance.test.js"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 0.4,
+        "promptCount": 1,
+        "editCount": 2,
+        "testRuns": 1,
+        "buildRuns": 0,
+        "effortTag": null
+      },
+      "linkedPrompts": [
+        {
+          "member": "a",
+          "ts": "2026-12-09T01:06:15.274Z",
+          "session": "b925c0cb-ea97-4ecb-9422-c6a497c7787c",
+          "text": "출석 분류 모듈을 src/attendance.js 에 만들어줘. 우리 스터디 규칙 때문에 기준이 정해져 있어:\n- 수업 시작 후 10분 이내 도착은 출석(present), 10분 초과 30분 이내는 지각(late), 30분 초과는 결석(absent)\n- 시각은 'HH:MM' 24시간제 문자열로 받는다\n- 팀에서 외부 라이브러리는 안 쓰기로 했으니 Date 파싱 라이브러리 쓰지 말고 분 단위 정수로 계산해\n- classify(start, arrival) 하나만 export\n테스트는 test/attendance.test.js 에 node:test 로 경계값(10분, 30분) 위주로 만들고 npm test 로 돌려봐. 마지막에 npm install 한 번 실행해서 package-lock.json 도 만들어 둬.",
+          "len": 399,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "128376192d828d628c3d928c83d142942e1d2a88",
+      "short": "1283761",
+      "date": "2026-12-09T12:39:25+09:00",
+      "author": "a",
+      "coAuthors": [],
+      "subject": "주간 출석률 요약과 결석 경고 추가",
+      "body": "운영 규칙(결석 2회 경고)에 맞춰 summarizeWeek() 구현. 슬랙 연동 대비 .env.example 추가",
+      "added": 98,
+      "removed": 0,
+      "files": [
+        ".env.example",
+        ".gitignore",
+        "src/summary.js",
+        "test/summary.test.js"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 12.7,
+        "promptCount": 2,
+        "editCount": 3,
+        "testRuns": 1,
+        "buildRuns": 0,
+        "effortTag": null
+      },
+      "linkedPrompts": [
+        {
+          "member": "a",
+          "ts": "2026-12-09T03:06:42.842Z",
+          "session": "3462b7ea-fea7-4624-8893-404d8a6defd6",
+          "text": "주간 출석률 요약 함수 summarizeWeek(records) 를 src/summary.js 에 추가해줘. 입력은 이런 형식이야:\n[코드 5줄 생략]\nclassify()를 재사용하고, 사람별로 출석/지각/결석 횟수와 출석률(출석+지각을 출석으로 본다)을 돌려줘. 결석이 2회 이상인 사람은 warnings 배열에 이름을 넣어줘. 이건 스터디 운영 규칙상 2회 결석이면 경고를 주기 때문이야. 테스트도 추가하고 npm test 로 확인해.",
+          "len": 492,
+          "collapsed": 1
+        },
+        {
+          "member": "a",
+          "ts": "2026-12-09T03:19:11.758Z",
+          "session": "3462b7ea-fea7-4624-8893-404d8a6defd6",
+          "text": "나중에 결석 경고를 슬랙으로 보낼 거야. 테스트용 토큰은 [REDACTED] 이고 API 키는 [REDACTED] 인데, 코드에는 절대 넣지 말고 .env.example 에 SLACK_TOKEN= 자리만 만들어줘. 실제 연동은 아직 하지 마.",
+          "len": 186,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "d31e69a228a188e04222b723dae245295bef5c2b",
+      "short": "d31e69a",
+      "date": "2026-12-10T16:34:18+09:00",
+      "author": "a",
+      "coAuthors": [],
+      "subject": "자정을 넘긴 도착 시각 분류 오류 수정",
+      "body": "23:50 시작/00:05 도착이 출석으로 나오던 문제. 도착이 시작보다 이르면 다음 날로 보도록 수정하고 재현 테스트 추가",
+      "added": 15,
+      "removed": 1,
+      "files": [
+        "src/attendance.js",
+        "test/attendance.test.js"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 67.8,
+        "promptCount": 4,
+        "editCount": 3,
+        "testRuns": 2,
+        "buildRuns": 0,
+        "effortTag": "high-small"
+      },
+      "linkedPrompts": [
+        {
+          "member": "a",
+          "ts": "2026-12-10T06:18:27.169Z",
+          "session": "e4c71bfb-d5ff-4064-94d5-1d950ab1146f",
+          "text": "스터디 공지방에 버그 제보가 왔어: 밤 11시 50분(23:50)에 시작한 심야 스터디에 00:05에 온 사람이 '출석'으로 찍혔대. 15분 늦었으니 지각이어야 해. test/attendance.test.js 에 이 상황 재현 테스트를 2개 이내로 추가하고 npm test 로 돌려서 실패하는 걸 먼저 확인해줘. 아직 고치지는 마.",
+          "len": 185,
+          "collapsed": 0
+        },
+        {
+          "member": "a",
+          "ts": "2026-12-10T06:40:55.970Z",
+          "session": "e4c71bfb-d5ff-4064-94d5-1d950ab1146f",
+          "text": "실패 원인을 설명해줘. 코드는 아직 고치지 말고, 23:59 시작 → 00:00 도착, 같은 시각 도착 같은 다른 경계도 node -e 로 classify 를 직접 호출해서 결과만 확인해줘.",
+          "len": 106,
+          "collapsed": 0
+        },
+        {
+          "member": "a",
+          "ts": "2026-12-10T07:03:17.770Z",
+          "session": "e4c71bfb-d5ff-4064-94d5-1d950ab1146f",
+          "text": "자정 넘김 판단 기준을 내가 정할게. '도착 시각이 시작 시각보다 이르면 다음 날 도착으로 본다'로 하자. 우리 스터디는 시작 전에 미리 와서 기다리는 경우를 출석으로만 처리하면 되고, 시작보다 30분 넘게 일찍 오는 일은 없어서 이 가정으로 충분해. 이 가정이 기존 테스트 기대값과 충돌하는 게 있는지 npm test 결과와 테스트 코드를 보고 알려줘. 아직 고치지 마.",
+          "len": 208,
+          "collapsed": 0
+        },
+        {
+          "member": "a",
+          "ts": "2026-12-10T07:25:49.998Z",
+          "session": "e4c71bfb-d5ff-4064-94d5-1d950ab1146f",
+          "text": "좋아, 그 가정대로 최소 변경으로 고쳐줘. 다른 동작은 바꾸지 말고, 고친 뒤 npm test 가 전부 통과하는지 확인해.",
+          "len": 68,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "986d8acc7b1ee7a1fe800c80021b8a82177b7e93",
+      "short": "986d8ac",
+      "date": "2026-12-11T09:19:32+09:00",
+      "author": "b",
+      "coAuthors": [],
+      "subject": "대시보드 페이지 추가",
+      "body": "",
+      "added": 474,
+      "removed": 0,
+      "files": [
+        "public/dashboard.html"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 1.7,
+        "promptCount": 1,
+        "editCount": 5,
+        "testRuns": 0,
+        "buildRuns": 0,
+        "effortTag": null
+      },
+      "linkedPrompts": [
+        {
+          "member": "b",
+          "ts": "2026-12-11T00:14:50.900Z",
+          "session": "f488d948-1112-45fc-bc52-2663cb0180e3",
+          "text": "출석 통계 대시보드 페이지를 public/dashboard.html 한 파일로 전부 만들어줘. 샘플 데이터는 코드로 생성하지 말고 학생 300명 분을 배열에 한 줄에 한 명씩 직접 적어줘.",
+          "len": 105,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "82c5486267ee65002575151c7a7f8786a234acf7",
+      "short": "82c5486",
+      "date": "2026-12-11T11:55:40+09:00",
+      "author": "b",
+      "coAuthors": [],
+      "subject": "출석 기록 내보내기 페이지 추가",
+      "body": "",
+      "added": 821,
+      "removed": 0,
+      "files": [
+        "public/export.html"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 1.9,
+        "promptCount": 1,
+        "editCount": 1,
+        "testRuns": 0,
+        "buildRuns": 0,
+        "effortTag": "quick-large"
+      },
+      "linkedPrompts": [
+        {
+          "member": "b",
+          "ts": "2026-12-11T02:51:46.644Z",
+          "session": "20c426af-e64a-4e29-8c3e-2bb9b1782760",
+          "text": "출석 기록 내보내기 페이지를 public/export.html 한 파일로 전부 만들어줘. 샘플 데이터는 코드로 생성하지 말고 학생 600명 분을 배열에 한 줄에 한 명씩 직접 적어줘.",
+          "len": 102,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "bdafaff4a66adf4ecfb004cb308abdf4ae7ae13a",
+      "short": "bdafaff",
+      "date": "2026-12-11T12:18:57+09:00",
+      "author": "b",
+      "coAuthors": [],
+      "subject": "대시보드 제목 변경",
+      "body": "",
+      "added": 2,
+      "removed": 2,
+      "files": [
+        "public/dashboard.html"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 0.2,
+        "promptCount": 1,
+        "editCount": 2,
+        "testRuns": 0,
+        "buildRuns": 0,
+        "effortTag": null
+      },
+      "linkedPrompts": [
+        {
+          "member": "b",
+          "ts": "2026-12-11T03:15:46.647Z",
+          "session": "26b86481-a221-416d-84ef-e8bfae9d514b",
+          "text": "대시보드 제목 '스터디 출석 현황'으로 바꿔줘",
+          "len": 25,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "7100a8c7bbc3a05555217e4caed765b94230f1fb",
+      "short": "7100a8c",
+      "date": "2026-12-11T17:19:30+09:00",
+      "author": "c",
+      "coAuthors": [],
+      "subject": "3차 회의록 추가",
+      "body": "자정 넘김 기준, 시연 범위, 토큰 관리 방식을 팀이 합의한 근거를 남기기 위해 정리함",
+      "added": 17,
+      "removed": 0,
+      "files": [
+        "docs/meeting-2026-12-11.md"
+      ],
+      "artifacts": [],
+      "direct": true,
+      "effort": null,
+      "linkedPrompts": []
+    },
+    {
+      "hash": "b7d366c9ba39bd456867947f02cbb0775f939dcc",
+      "short": "b7d366c",
+      "date": "2026-12-11T18:49:32+09:00",
+      "author": "c",
+      "coAuthors": [
+        "a"
+      ],
+      "subject": "중간 발표 자료 추가",
+      "body": "회의에서 정한 10분 구성(문제 정의/시연/한계)에 맞춰 작성. 기능 시연 슬라이드는 에이와 함께 구성함",
+      "added": 0,
+      "removed": 0,
+      "files": [],
+      "artifacts": [
+        {
+          "path": "docs/중간발표.pptx",
+          "status": "added"
+        }
+      ],
+      "direct": true,
+      "effort": null,
+      "linkedPrompts": []
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/중간발표.pptx",
+      "status": "added",
+      "author": "c",
+      "coAuthors": [
+        "a"
+      ],
+      "commit": "b7d366c",
+      "date": "2026-12-11"
+    }
+  ],
+  "timeline": [
+    {
+      "weekStart": "2026-12-07",
+      "commits": [
+        "807357a",
+        "a7c8ad6",
+        "1283761",
+        "d31e69a",
+        "986d8ac",
+        "82c5486",
+        "bdafaff",
+        "7100a8c",
+        "b7d366c"
+      ],
+      "byMember": {
+        "c": 3,
+        "a": 3,
+        "b": 3
+      }
+    }
+  ]
+}

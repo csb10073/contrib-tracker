@@ -1,0 +1,9 @@
+# 모든 텍스트 파일을 LF로 저장·체크아웃한다.
+# Windows(core.autocrlf=true)에서 clone해도 .sh가 CRLF로 바뀌어 bash가 깨지거나
+# 스냅샷 테스트(바이트 비교)가 틀어지지 않게 한다.
+* text=auto eol=lf
+
+*.pptx binary
+*.png  binary
+*.jpg  binary
+*.pdf  binary

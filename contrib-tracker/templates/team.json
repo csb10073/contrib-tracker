@@ -1,0 +1,7 @@
+{
+  "project": "프로젝트명",
+  "members": [
+    { "id": "kim", "name": "김OO", "emails": ["kim@example.com"] },
+    { "id": "lee", "name": "이OO", "emails": ["lee@example.com"] }
+  ]
+}

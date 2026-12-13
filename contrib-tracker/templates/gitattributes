@@ -1,0 +1,1 @@
+.contrib/logs/*.jsonl merge=union

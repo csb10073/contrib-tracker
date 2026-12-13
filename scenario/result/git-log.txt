@@ -1,0 +1,11 @@
+ee59c72 12-11 18:59 c@test.local Merge branch 'main' of C:/Users/csb10/AppData/Local/Temp/claude/s/436510718157/scratchpad/scenario/remote
+b7d366c 12-11 18:49 c@test.local 중간 발표 자료 추가
+7100a8c 12-11 17:19 c@test.local 3차 회의록 추가
+bdafaff 12-11 12:18 b@test.local 대시보드 제목 변경
+82c5486 12-11 11:55 b@test.local 출석 기록 내보내기 페이지 추가
+c7d4e04 12-11 10:50 b@test.local 대시보드 출석률 소수점 자리 수정
+986d8ac 12-11 09:19 b@test.local 대시보드 페이지 추가
+d31e69a 12-10 16:34 a@test.local 자정을 넘긴 도착 시각 분류 오류 수정
+1283761 12-09 12:39 a@test.local 주간 출석률 요약과 결석 경고 추가
+a7c8ad6 12-09 10:31 a@test.local 출석 분류 기능 추가 (출석/지각/결석)
+807357a 12-08 20:55 c@test.local 프로젝트 초기 설정: README, package.json, 기여 기록 설정(.contrib)

@@ -1,0 +1,502 @@
+{
+  "meta": {
+    "schema": 1,
+    "project": "테스트 프로젝트",
+    "headCommit": "7c807353c0b0b0e705c88ecb34e9e1b84e0623ca",
+    "headShort": "7c80735",
+    "period": {
+      "since": "2026-11-30",
+      "until": "2026-12-09",
+      "timezone": "+09:00",
+      "sinceGiven": false,
+      "untilGiven": false
+    },
+    "lastHookTs": {
+      "a": "2026-12-01T05:06:00.000Z",
+      "b": "2026-12-02T01:13:00.000Z",
+      "c": null
+    },
+    "unregisteredAuthors": [
+      {
+        "email": "x@else.local",
+        "name": "X",
+        "commits": 1
+      }
+    ],
+    "unregisteredRecordCount": 2,
+    "invalidLogLines": 0,
+    "excludedOnlyCommits": [
+      "7c80735"
+    ],
+    "unlinkedPromptCount": 1,
+    "config": {
+      "idleGapMinutes": 30,
+      "effort": {
+        "highMinutes": 60,
+        "smallLines": 20,
+        "largeLines": 500,
+        "quickMinutes": 10
+      },
+      "exclude": [
+        "**/package-lock.json",
+        "**/yarn.lock",
+        "**/pnpm-lock.yaml",
+        "**/poetry.lock",
+        "dist/**",
+        "build/**",
+        "node_modules/**",
+        ".contrib/**"
+      ],
+      "artifacts": [
+        "**/*.{ppt,pptx,key,pdf,doc,docx,hwp,hwpx,xls,xlsx}",
+        "**/*.{png,jpg,jpeg,gif,svg,fig,mp4}"
+      ],
+      "promptMode": "full"
+    }
+  },
+  "members": [
+    {
+      "id": "a",
+      "name": "에이",
+      "git": {
+        "commits": 3,
+        "coAuthoredCommits": 1,
+        "added": 43,
+        "removed": 1,
+        "filesChanged": 2,
+        "activeDays": 2,
+        "topDirs": [
+          {
+            "dir": "src",
+            "lines": 43,
+            "files": 1
+          },
+          {
+            "dir": ".",
+            "lines": 1,
+            "files": 1
+          }
+        ],
+        "artifactChanges": 0
+      },
+      "hook": {
+        "sessions": 2,
+        "workMinutes": 72,
+        "prompts": 4,
+        "editedFiles": 1,
+        "bash": {
+          "total": 4,
+          "test": 4,
+          "build": 0,
+          "git": 0,
+          "other": 0
+        }
+      },
+      "ai": {
+        "prompts": 4,
+        "avgHumanChars": 30.8,
+        "aiEditedLines": 42,
+        "committedAddedLines": 43,
+        "aiEditRatio": 0.98
+      },
+      "commits": [
+        {
+          "short": "6906c81",
+          "coAuthored": false
+        },
+        {
+          "short": "d965779",
+          "coAuthored": false
+        },
+        {
+          "short": "533fab9",
+          "coAuthored": false
+        },
+        {
+          "short": "e25c7d1",
+          "coAuthored": true
+        }
+      ],
+      "directCommits": [
+        "6906c81"
+      ],
+      "unlinkedPromptCount": 0
+    },
+    {
+      "id": "b",
+      "name": "비",
+      "git": {
+        "commits": 2,
+        "coAuthoredCommits": 0,
+        "added": 801,
+        "removed": 1,
+        "filesChanged": 1,
+        "activeDays": 1,
+        "topDirs": [
+          {
+            "dir": "src",
+            "lines": 802,
+            "files": 1
+          }
+        ],
+        "artifactChanges": 0
+      },
+      "hook": {
+        "sessions": 1,
+        "workMinutes": 33,
+        "prompts": 3,
+        "editedFiles": 2,
+        "bash": {
+          "total": 0,
+          "test": 0,
+          "build": 0,
+          "git": 0,
+          "other": 0
+        }
+      },
+      "ai": {
+        "prompts": 3,
+        "avgHumanChars": 13,
+        "aiEditedLines": 801,
+        "committedAddedLines": 801,
+        "aiEditRatio": 1
+      },
+      "commits": [
+        {
+          "short": "59ba7b5",
+          "coAuthored": false
+        },
+        {
+          "short": "9f12dd6",
+          "coAuthored": false
+        }
+      ],
+      "directCommits": [],
+      "unlinkedPromptCount": 1
+    },
+    {
+      "id": "c",
+      "name": "씨",
+      "git": {
+        "commits": 2,
+        "coAuthoredCommits": 0,
+        "added": 30,
+        "removed": 0,
+        "filesChanged": 3,
+        "activeDays": 2,
+        "topDirs": [
+          {
+            "dir": "docs",
+            "lines": 30,
+            "files": 1
+          }
+        ],
+        "artifactChanges": 2
+      },
+      "hook": null,
+      "ai": null,
+      "commits": [
+        {
+          "short": "e25c7d1",
+          "coAuthored": false
+        },
+        {
+          "short": "185198b",
+          "coAuthored": false
+        }
+      ],
+      "directCommits": [
+        "e25c7d1",
+        "185198b"
+      ],
+      "unlinkedPromptCount": 0
+    }
+  ],
+  "commits": [
+    {
+      "hash": "6906c81df30808e120907241ba8aa45abdaca68a",
+      "short": "6906c81",
+      "date": "2026-11-30T09:00:00+09:00",
+      "author": "a",
+      "coAuthors": [],
+      "subject": "프로젝트 초기 설정",
+      "body": "",
+      "added": 1,
+      "removed": 0,
+      "files": [
+        "README.md"
+      ],
+      "artifacts": [],
+      "direct": true,
+      "effort": null,
+      "linkedPrompts": []
+    },
+    {
+      "hash": "d9657791e7fd939e6cbf9b050733e11dfcff0036",
+      "short": "d965779",
+      "date": "2026-12-01T10:10:00+09:00",
+      "author": "a",
+      "coAuthors": [],
+      "subject": "로그인 기능 구현",
+      "body": "실패 5회 잠금 (요구사항 3번)",
+      "added": 40,
+      "removed": 0,
+      "files": [
+        "src/auth.js"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 5,
+        "promptCount": 1,
+        "editCount": 1,
+        "testRuns": 1,
+        "buildRuns": 0,
+        "effortTag": null
+      },
+      "linkedPrompts": [
+        {
+          "member": "a",
+          "ts": "2026-12-01T01:01:00.000Z",
+          "session": "s1",
+          "text": "로그인 기능 구현해줘. 과제 요구사항 3번 때문에 실패 5회면 계정을 잠가야 해.\n[코드 12줄 생략]",
+          "len": 400,
+          "collapsed": 1
+        }
+      ]
+    },
+    {
+      "hash": "533fab98ada8150101d63aaace93e0a720d0da3e",
+      "short": "533fab9",
+      "date": "2026-12-01T14:10:00+09:00",
+      "author": "a",
+      "coAuthors": [],
+      "subject": "잠금 시각 비교를 UTC로 수정",
+      "body": "",
+      "added": 2,
+      "removed": 1,
+      "files": [
+        "src/auth.js"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 65.5,
+        "promptCount": 3,
+        "editCount": 1,
+        "testRuns": 3,
+        "buildRuns": 0,
+        "effortTag": "high-small"
+      },
+      "linkedPrompts": [
+        {
+          "member": "a",
+          "ts": "2026-12-01T04:00:30.000Z",
+          "session": "s2",
+          "text": "로그인 테스트가 가끔 실패해. 원인 찾아줘",
+          "len": 22,
+          "collapsed": 0
+        },
+        {
+          "member": "a",
+          "ts": "2026-12-01T04:20:00.000Z",
+          "session": "s2",
+          "text": "잠금 시각 비교하는 부분에 로그를 더 찍어봐",
+          "len": 24,
+          "collapsed": 0
+        },
+        {
+          "member": "a",
+          "ts": "2026-12-01T04:45:00.000Z",
+          "session": "s2",
+          "text": "타임존 차이 때문인 것 같아. UTC로 비교하도록 고쳐줘",
+          "len": 30,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "59ba7b5c33b858884e403dd1f86627802e509e95",
+      "short": "59ba7b5",
+      "date": "2026-12-02T09:08:00+09:00",
+      "author": "b",
+      "coAuthors": [],
+      "subject": "대시보드 페이지 추가",
+      "body": "",
+      "added": 800,
+      "removed": 0,
+      "files": [
+        "src/dashboard.js"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 3,
+        "promptCount": 1,
+        "editCount": 1,
+        "testRuns": 0,
+        "buildRuns": 0,
+        "effortTag": "quick-large"
+      },
+      "linkedPrompts": [
+        {
+          "member": "b",
+          "ts": "2026-12-02T00:01:00.000Z",
+          "session": "s3",
+          "text": "대시보드 페이지 전부 만들어줘",
+          "len": 15,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "9f12dd602cb6d79e975df5b8792d6c6bd52c5eb5",
+      "short": "9f12dd6",
+      "date": "2026-12-02T10:20:00+09:00",
+      "author": "b",
+      "coAuthors": [],
+      "subject": "대시보드 버그 수정",
+      "body": "",
+      "added": 1,
+      "removed": 1,
+      "files": [
+        "src/dashboard.js"
+      ],
+      "artifacts": [],
+      "direct": false,
+      "effort": {
+        "workMinutes": 1,
+        "promptCount": 1,
+        "editCount": 1,
+        "testRuns": 0,
+        "buildRuns": 0,
+        "effortTag": null
+      },
+      "linkedPrompts": [
+        {
+          "member": "b",
+          "ts": "2026-12-02T00:30:00.000Z",
+          "session": "s3",
+          "text": "이거 고쳐줘",
+          "len": 6,
+          "collapsed": 0
+        }
+      ]
+    },
+    {
+      "hash": "e25c7d1d58a0504e40e11c2adbdbe41a52996d23",
+      "short": "e25c7d1",
+      "date": "2026-12-03T16:00:00+09:00",
+      "author": "c",
+      "coAuthors": [
+        "a"
+      ],
+      "subject": "중간발표 회의록과 발표 자료 추가",
+      "body": "발표 구조를 팀과 합의한 내용을 정리함",
+      "added": 30,
+      "removed": 0,
+      "files": [
+        "docs/meeting-1203.md"
+      ],
+      "artifacts": [
+        {
+          "path": "docs/발표.pptx",
+          "status": "added"
+        }
+      ],
+      "direct": true,
+      "effort": null,
+      "linkedPrompts": []
+    },
+    {
+      "hash": "217bf6710637bbc3a7432a2b9ce6da116b062c2d",
+      "short": "217bf67",
+      "date": "2026-12-04T11:30:00+09:00",
+      "author": null,
+      "authorName": "X",
+      "authorEmail": "x@else.local",
+      "coAuthors": [],
+      "subject": "README 수정",
+      "body": "",
+      "added": 2,
+      "removed": 0,
+      "files": [
+        "README.md"
+      ],
+      "artifacts": [],
+      "direct": true,
+      "effort": null,
+      "linkedPrompts": []
+    },
+    {
+      "hash": "185198b3235480f146bd2a74d1e1cf78611adfde",
+      "short": "185198b",
+      "date": "2026-12-08T10:00:00+09:00",
+      "author": "c",
+      "coAuthors": [],
+      "subject": "최종 보고서 PDF 추가",
+      "body": "",
+      "added": 0,
+      "removed": 0,
+      "files": [],
+      "artifacts": [
+        {
+          "path": "docs/final.pdf",
+          "status": "added"
+        }
+      ],
+      "direct": true,
+      "effort": null,
+      "linkedPrompts": []
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "docs/발표.pptx",
+      "status": "added",
+      "author": "c",
+      "coAuthors": [
+        "a"
+      ],
+      "commit": "e25c7d1",
+      "date": "2026-12-03"
+    },
+    {
+      "path": "docs/final.pdf",
+      "status": "added",
+      "author": "c",
+      "coAuthors": [],
+      "commit": "185198b",
+      "date": "2026-12-08"
+    }
+  ],
+  "timeline": [
+    {
+      "weekStart": "2026-11-30",
+      "commits": [
+        "6906c81",
+        "d965779",
+        "533fab9",
+        "59ba7b5",
+        "9f12dd6",
+        "e25c7d1",
+        "217bf67"
+      ],
+      "byMember": {
+        "a": 3,
+        "b": 2,
+        "c": 1,
+        "(미등록)": 1
+      }
+    },
+    {
+      "weekStart": "2026-12-07",
+      "commits": [
+        "185198b"
+      ],
+      "byMember": {
+        "c": 1
+      }
+    }
+  ]
+}
