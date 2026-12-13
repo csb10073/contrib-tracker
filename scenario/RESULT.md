@@ -3,7 +3,7 @@
 CLAUDE.md 7장 시나리오를 **실제 Claude Code 세션**(`claude -p --plugin-dir ./contrib-tracker`, 모델 sonnet / 보고서 생성은 opus)으로 실행했다.
 hook·git·push/pull·`/contrib-report`는 모두 실제로 동작했고, 시간만 시뮬레이션 시계로 흉내 냈다 (아래 "시간 흉내").
 
-- 시나리오 스크립트: [01-setup.sh](01-setup.sh) → [02-a-features.sh](02-a-features.sh) → [03-a-debug.sh](03-a-debug.sh) → [04-b.sh](04-b.sh) → [05-b-more.sh](05-b-more.sh) → [06-c.sh](06-c.sh) → [07-report.sh](07-report.sh) → [08-check.sh](08-check.sh) (전체 실행 [run-all.sh](run-all.sh), 보조 함수 [lib.sh](lib.sh), 체크리스트 자동 점검 [check-checklist.js](check-checklist.js)). 실행 방법은 [README.md](../README.md) 4장
+- 시나리오 스크립트: [01-setup.sh](01-setup.sh) → [02-a-features.sh](02-a-features.sh) → [03-a-debug.sh](03-a-debug.sh) → [04-b.sh](04-b.sh) → [05-b-more.sh](05-b-more.sh) → [06-c.sh](06-c.sh) → [07-report.sh](07-report.sh) → [08-check.sh](08-check.sh) (전체 실행 [run-all.sh](run-all.sh), 보조 함수 [lib.sh](lib.sh), 체크리스트 자동 점검 [check-checklist.js](check-checklist.js)). 실행 방법은 [README.md](../README.md) 3.4
 - 결과물: [result/draft-2026-12-12.md](result/draft-2026-12-12.md) (생성된 보고서 초안), [result/draft-2026-12-12.data.json](result/draft-2026-12-12.data.json) (collect.js 출력), [result/git-log.txt](result/git-log.txt), [result/session-transcript.md](result/session-transcript.md) (가상 팀원이 보낸 요청과 Claude 응답)
 - 테스트 저장소 위치(프로젝트 밖): 세션 스크래치 디렉터리 `scenario/` (`remote.git`, `pc-a`, `pc-c`)
 
