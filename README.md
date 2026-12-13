@@ -30,8 +30,8 @@
 ## 1. 폴더 구성
 
 ```
-Final_Project/
-├── contrib-tracker/              # 플러그인 본체
+contrib-tracker/                  # 이 저장소 (clone한 폴더)
+├── contrib-tracker/              # 플러그인 본체 ← 3장의 <플러그인>은 이 폴더
 │   ├── .claude-plugin/plugin.json
 │   ├── hooks/hooks.json          # SessionStart/End, UserPromptSubmit, PostToolUse(Failure) → record.js
 │   ├── scripts/
@@ -67,7 +67,17 @@ Final_Project/
 
 ## 3. 팀 저장소에서 사용하기
 
-MVP에는 `/contrib-init`이 없으므로 템플릿을 직접 복사합니다. 아래 `<플러그인>`은 `contrib-tracker/` 폴더 경로입니다.
+MVP에는 `/contrib-init`이 없으므로 템플릿을 직접 복사합니다.
+
+**⓪ 플러그인 받기** (팀원 각자, 팀 저장소 **밖**에)
+
+```bash
+git clone https://github.com/csb10073/contrib-tracker.git
+```
+
+아래 `<플러그인>`은 clone한 폴더 **안의** `contrib-tracker/` 폴더입니다. 예를 들어 `C:\Users\me\contrib-tracker`에 clone했다면 `<플러그인>` = `C:\Users\me\contrib-tracker\contrib-tracker`입니다. 저장소가 비공개라면 팀원을 GitHub 저장소의 Collaborator로 초대해야 clone할 수 있습니다.
+
+명령은 bash 기준입니다. Windows에서는 Git Bash를 권장합니다. PowerShell에서도 ①의 명령이 동작하지만, `>>`로 만든 `.gitattributes`·`.gitignore`에 BOM과 CRLF가 붙습니다 (git은 그대로 인식합니다).
 
 **① 설정 파일 넣기** (팀원 한 명이 한 번, 커밋해서 공유)
 
@@ -81,7 +91,10 @@ cat <플러그인>/templates/gitignore     >> .gitignore        # .contrib/error
 git add .contrib .gitattributes .gitignore && git commit -m "기여 기록 설정"
 ```
 
-`team.json`의 `emails`에는 각자 `git config user.email` 값을 모두 넣습니다. GitHub에서 squash merge를 쓰면 `…@users.noreply.github.com` 주소도 넣으세요. `id`는 영문 소문자·숫자·`-`·`_`만 쓸 수 있습니다.
+`team.json`의 `emails`에는 팀원마다 다음 두 가지를 **처음부터** 모두 넣습니다. `id`는 영문 소문자·숫자·`-`·`_`만 쓸 수 있습니다.
+
+- 각자 컴퓨터의 `git config user.email` 값 (컴퓨터가 여러 대면 전부)
+- GitHub noreply 주소 `숫자+아이디@users.noreply.github.com` (GitHub → Settings → Emails에서 확인). GitHub 웹에서 생긴 커밋, 즉 저장소를 만들 때의 Initial commit, 웹에서 파일 수정, squash merge 등은 이 주소로 기록됩니다. 빠지면 그 커밋이 보고서에 "미등록 작성자"로 나옵니다.
 
 **② 플러그인을 켜고 평소처럼 작업**
 
@@ -89,8 +102,11 @@ git add .contrib .gitattributes .gitignore && git commit -m "기여 기록 설�
 claude --plugin-dir <플러그인>
 ```
 
+- **세션을 열 때마다** `--plugin-dir`를 붙여야 합니다. 빠뜨리면 경고 없이 아무것도 기록되지 않습니다. 작업 후 `.contrib/logs/<내 id>.jsonl`이 늘었는지 가끔 확인하세요.
 - `.contrib/team.json`이 있는 저장소에서만 기록합니다. 다른 프로젝트에는 아무것도 남기지 않습니다.
-- 내 이메일이 team.json에 없으면 세션 시작 때 경고가 뜨고, 기록은 `_unregistered.jsonl`로 갑니다.
+- 내 이메일이 team.json에 없으면 세션 시작 때 경고가 뜨고, 기록은 `.contrib/logs/_unregistered.jsonl`로 갑니다. 경고를 봤다면:
+  1. 세션을 끝내고 team.json `emails`에 그 이메일을 추가해 커밋합니다. 다음 세션부터 내 로그 파일에 기록됩니다.
+  2. 그 전에 쌓인 기록은 내 기록으로 **옮겨지지 않습니다**. `_unregistered.jsonl`도 커밋해 두면 보고서 9장에 "미등록 기록 N건"으로 밝혀집니다.
 
 **③ 결과물과 내 로그를 같은 커밋에** (MVP는 자동 stage가 없음)
 
@@ -112,6 +128,12 @@ claude --plugin-dir <플러그인>
 ```
 
 `reports/draft-YYYY-MM-DD.md`(보고서)와 `reports/draft-YYYY-MM-DD.data.json`(근거 지표)이 생깁니다. **팀원 전원이 읽고 확인한 뒤** 제출하세요.
+
+보고서를 만든 뒤 남는 것:
+
+- **`reports/`**: 초안을 저장소에 커밋하면, 다음 보고서에서 그 줄 수가 커밋한 사람의 추가 줄로 잡힙니다. 커밋해서 공유하려면 먼저 `.contrib/config.json`의 `exclude`에 `"reports/**"`를 추가하세요. 커밋하지 않고 파일로 공유해도 됩니다.
+- **내 로그 변경**: 보고서를 만든 세션도 `.contrib/logs/<내 id>.jsonl`에 기록됩니다. 다음 작업 커밋에 함께 넣으면 됩니다. 이 요청은 어떤 커밋에도 연결되지 않으므로 보고서 서술에는 쓰이지 않습니다.
+- 보고서는 **HEAD에 커밋된 기록만** 읽습니다. 커밋하지 않은 로그나 pull하지 않은 팀원의 커밋은 반영되지 않습니다.
 
 > **개인정보 안내**: 요청 원문(코드 블록은 `[코드 N줄 생략]`, API 키·비밀번호 형식은 `[REDACTED]`로 바뀐 뒤)과 실행한 명령이 저장소에 커밋되어 팀원 모두가 볼 수 있습니다. 저장소가 공개면 기록도 공개됩니다. 원문을 남기기 싫으면 `.contrib/config.json`에서 `"prompt": { "mode": "none" }`으로 바꾸세요 (글자 수만 기록).
 
@@ -160,7 +182,7 @@ remote.git  (GitHub 역할, bare 저장소)
 **Git Bash / macOS / Linux**
 
 ```bash
-cd Final_Project
+cd contrib-tracker               # clone한 이 저장소의 최상위 폴더
 export SCN="$HOME/contrib-scenario"
 bash scenario/run-all.sh
 ```
