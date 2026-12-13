@@ -102,7 +102,7 @@ git add .contrib .gitattributes .gitignore && git commit -m "기여 기록 설�
 claude --plugin-dir <플러그인>
 ```
 
-- **세션을 열 때마다** `--plugin-dir`를 붙여야 합니다. 빠뜨리면 경고 없이 아무것도 기록되지 않습니다. 작업 후 `.contrib/logs/<내 id>.jsonl`이 늘었는지 가끔 확인하세요.
+- **세션을 열 때마다** `--plugin-dir`를 붙여야 합니다. 빠뜨리면 경고 없이 아무것도 기록되지 않습니다. 그 세션에서 Claude가 만든 결과물을 커밋하면 보고서에는 "직접 작업 (과정 기록 없음)"으로 나오고, 그 줄 수가 AI 편집 비율의 분모에만 더해져 비율이 실제보다 낮아집니다. 작업 후 `.contrib/logs/<내 id>.jsonl`이 늘었는지 가끔 확인하세요.
 - `.contrib/team.json`이 있는 저장소에서만 기록합니다. 다른 프로젝트에는 아무것도 남기지 않습니다.
 - 내 이메일이 team.json에 없으면 세션 시작 때 경고가 뜨고, 기록은 `.contrib/logs/_unregistered.jsonl`로 갑니다. 경고를 봤다면:
   1. 세션을 끝내고 team.json `emails`에 그 이메일을 추가해 커밋합니다. 다음 세션부터 내 로그 파일에 기록됩니다.
