@@ -193,6 +193,14 @@ bash scenario/run-all.sh
 $env:SCN = "$HOME\contrib-scenario"; & "C:\Program Files\Git\bin\bash.exe" scenario/run-all.sh
 ```
 
+**Claude Code 안에서** (Claude에게 "README 4장대로 시나리오 실행해"라고 맡기는 경우)
+
+위 Git Bash 명령을 그대로 쓰면 됩니다. 하위 세션을 방해하는 환경변수는 `lib.sh`가 지웁니다. 다만 20~40분이 걸려 일반 명령 제한 시간(기본 2분)을 넘기므로, **백그라운드로 실행하고 출력을 파일로 남기라고** 함께 요청하세요.
+
+```bash
+export SCN="$HOME/contrib-scenario" && bash scenario/run-all.sh > "$SCN.log" 2>&1
+```
+
 한 단계씩 보고 싶으면 차례대로 실행합니다. 순서를 지켜야 하며, 단계마다 결과를 확인할 수 있습니다.
 
 ```bash
@@ -244,12 +252,17 @@ cat "$SCN/transcript.md"                                          # 가상 팀�
 
 ### 4.5 직접 확인: team.json 없는 저장소에는 기록하지 않음
 
-자동 점검 2번은 단위 테스트로 대신합니다. 실제 세션으로 확인하려면 다음을 실행합니다.
+자동 점검 2번은 단위 테스트로 대신합니다. 실제 세션으로 확인하려면 다음을 실행합니다. 일반 터미널에서도, Claude Code 안(Claude에게 실행을 맡기거나 `!`로 직접 입력)에서도 그대로 동작하도록 한 블록으로 묶었습니다.
 
 ```bash
-mkdir /tmp/noteam && cd /tmp/noteam && git init -q && echo hi > a.txt
-claude -p "a.txt 내용을 hello로 바꿔줘" --plugin-dir <플러그인> --permission-mode acceptEdits
-ls -a          # .contrib 가 생기지 않았으면 정상
+(
+  # Claude Code 안에서 실행할 때만: 부모 세션의 환경변수가 하위 claude 인증을 방해할 수 있어 지운다 (4.6, 괄호 밖에는 영향 없음)
+  [ -n "$CLAUDECODE" ] && unset $(env | grep -E '^(CLAUDE|ANTHROPIC|AI_AGENT)' | grep -v '^ANTHROPIC_API_KEY=' | cut -d= -f1)
+  mkdir -p /tmp/noteam && cd /tmp/noteam && git init -q && echo hi > a.txt
+  claude -p "a.txt 내용을 hello로 바꿔줘" --plugin-dir <플러그인> --permission-mode acceptEdits
+  cat a.txt      # hello 로 바뀌었으면 세션이 실제로 동작한 것
+  ls -a          # .contrib 가 생기지 않았으면 정상
+)
 ```
 
 ### 4.6 결과가 기대와 다를 때
@@ -263,7 +276,7 @@ Claude의 응답은 실행할 때마다 달라서, 드물게 시나리오 조건
 | B의 "고쳐줘" 커밋이 로그만 바뀜 | Claude가 고칠 곳이 없다고 판단 | 정상 동작입니다. collect.js가 "로그만 바꾼 커밋"으로 빼고 보고서 9장에 밝힙니다 |
 | `Failed to authenticate` | CLI 로그인 만료 | `claude auth login` |
 | `/contrib-report`가 `C:/Program Files/Git/contrib-report`로 바뀜 | Git Bash 경로 변환 | 스크립트는 `MSYS_NO_PATHCONV=1`로 막아 둠. 직접 칠 때도 이 변수를 붙이세요 |
-| Claude Code 안에서 스크립트를 돌리면 하위 세션 인증 실패 | 부모 세션 환경변수 간섭 | `lib.sh`가 `CLAUDECODE`가 있을 때 관련 변수를 지웁니다. 그래도 안 되면 일반 터미널에서 실행하세요 |
+| Claude Code 안에서 `claude -p`를 실행하면 하위 세션 인증 실패 | 부모 세션 환경변수(`CLAUDECODE` 등) 간섭 | 시나리오 스크립트는 `lib.sh`가 자동으로 지웁니다. 직접 칠 때는 4.5처럼 `unset` 줄을 같은 블록 맨 앞에 넣으세요. 그래도 안 되면 일반 터미널에서 실행하세요 |
 
 중간 단계만 다시 돌리면 커밋이 쌓이므로, 깨끗하게 보려면 `01-setup.sh`부터 다시 실행하세요.
 
