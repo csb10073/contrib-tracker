@@ -1,4 +1,4 @@
-ee59c72 12-11 18:59 c@test.local Merge branch 'main' of C:/Users/csb10/AppData/Local/Temp/claude/s/436510718157/scratchpad/scenario/remote
+ee59c72 12-11 18:59 c@test.local Merge branch 'main' of C:/Users/user/AppData/Local/Temp/claude/s/436510718157/scratchpad/scenario/remote
 b7d366c 12-11 18:49 c@test.local 중간 발표 자료 추가
 7100a8c 12-11 17:19 c@test.local 3차 회의록 추가
 bdafaff 12-11 12:18 b@test.local 대시보드 제목 변경
